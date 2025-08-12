@@ -4,6 +4,6 @@ from mcp.server.fastmcp import FastMCP
 mcp = FastMCP("exchange-mcp")
 
 # Import all tools to ensure they are registered
-from .example import (
+from .tools import (
     example_tool,
 )
